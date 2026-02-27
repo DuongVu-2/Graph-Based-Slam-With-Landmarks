@@ -1,0 +1,4 @@
+[35m[1mScanning dependencies of target DetectLandmarks[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/DetectLandmarks.dir/src/DetectLandmarks.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/robotics/DuongVu/GraphBasedSlamWithLandmarks/devel/.private/slam/lib/slam/DetectLandmarks[0m
+[100%] Built target DetectLandmarks

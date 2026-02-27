@@ -1,0 +1,6 @@
+<launch>
+    <include file = "$(find olelidar)/launch/scan.launch" />
+    <include file = "$(find rf2o_laser_odometry)/launch/rf2o_laser_odometry.launch" />
+    <node pkg = "slam" type = "init_landmark" name = "init_landmark" output = "screen" />
+</launch>
+

@@ -1,0 +1,12 @@
+<launch>
+    <include file = "$(find olelidar)/launch/scan.launch" />
+    <node pkg = "slam" type = "ndt_node" name = "ndt_node" output = "screen" />
+    <param name="max_iter_num" value="25"/>
+    <param name="scan_step" value="5"/>
+    <param name="max_dist" value="0.4"/>
+    <param name="epsilon" value="0.001"/>
+    <param name="cov_regularization" value="0.05"/>
+    <param name="motion_trans_thresh" value="0.003"/>
+    <param name="motion_rot_thresh" value="0.002"/>
+    <param name="damping" value="0.01"/>
+</launch>

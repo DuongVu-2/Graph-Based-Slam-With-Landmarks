@@ -1,0 +1,11 @@
+digraph G {
+"base_link" -> "scan_2"[label="Broadcaster: /base_link_to_scan_2\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 1770866829.361 sec old)\nBuffer length: 0.000 sec\n"];
+"base_link" -> "rear_scan_inverted"[label="Broadcaster: /base_link_to_rear_scan_broadcaster\nAverage rate: 50.033 Hz\nMost recent transform: 1770866829.372 ( -0.011 sec old)\nBuffer length: 4.977 sec\n"];
+"base_link" -> "imu"[label="Broadcaster: /base_link_to_imu\nAverage rate: 50.030 Hz\nMost recent transform: 1770866829.375 ( -0.014 sec old)\nBuffer length: 4.977 sec\n"];
+"base_link" -> "front_scan"[label="Broadcaster: /base_link_to_front_scan_broadcaster\nAverage rate: 50.030 Hz\nMost recent transform: 1770866829.375 ( -0.014 sec old)\nBuffer length: 4.977 sec\n"];
+"base_link" -> "scan_1"[label="Broadcaster: /base_link_to_scan_1\nAverage rate: 10.197 Hz\nMost recent transform: 1770866829.456 ( -0.095 sec old)\nBuffer length: 4.903 sec\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1770866829.361"[ shape=plaintext ] ;
+ }->"base_link";
+}

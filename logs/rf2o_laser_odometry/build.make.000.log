@@ -1,0 +1,8 @@
+[35m[1mScanning dependencies of target rf2o_laser_odometry[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o[0m
+[ 50%] [32m[1mLinking CXX shared library /home/robotics/DuongVu/GraphBasedSlamWithLandmarks/devel/.private/rf2o_laser_odometry/lib/librf2o_laser_odometry.so[0m
+[ 50%] Built target rf2o_laser_odometry
+[35m[1mScanning dependencies of target rf2o_laser_odometry_node[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/robotics/DuongVu/GraphBasedSlamWithLandmarks/devel/.private/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node[0m
+[100%] Built target rf2o_laser_odometry_node
